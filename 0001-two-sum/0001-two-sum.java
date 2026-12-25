@@ -1,28 +1,22 @@
+import java.util.HashMap;
+import java.util.Map;
+
 class Solution {
     public int[] twoSum(int[] nums, int target) {
-        int[] temp = new int[2];
+        Map<Integer, Integer> map = new HashMap<>();
+        
         for (int i = 0; i < nums.length; i++) {
-            for (int j = i + 1; j < nums.length; j++) {
-                if (nums[i] + nums[j] == target) {
-                    temp[0] = i;
-                    temp[1] = j;
-                    return temp;
-                }
+            int complement = target - nums[i];
+            
+            // Check if the required complement has already been seen
+            if (map.containsKey(complement)) {
+                return new int[] { map.get(complement), i };
             }
+            
+            // Store the current number and its index
+            map.put(nums[i], i);
         }
-        return new int[0]; // Return empty array if no match found
-    }
-
-    public static void main(String args[]) {
-        int a[] = { 2, 7, 11, 15 };
-        int target = 9;
-        int[] ans; // Declare only
-
-        Solution obj1 = new Solution();
-        ans = obj1.twoSum(a, target);
-
-        for (int i = 0; i < ans.length; i++) {
-            System.out.print(ans[i] + " ");
-        }
+        
+        return new int[0];
     }
 }
