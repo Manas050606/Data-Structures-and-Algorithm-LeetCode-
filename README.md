@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0400-nth-digit](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0400-nth-digit) |
 | [0412-fizz-buzz](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0507-perfect-number) |
+| [0672-bulb-switcher-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/1716-calculate-money-in-leetcode-bank) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Simulation
 |  |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
 |  |
@@ -224,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
