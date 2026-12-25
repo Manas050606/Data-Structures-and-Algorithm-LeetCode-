@@ -257,4 +257,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0232-implement-queue-using-stacks) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
