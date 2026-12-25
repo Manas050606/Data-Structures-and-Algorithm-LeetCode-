@@ -1,33 +1,39 @@
-import java.util.Stack;
-
 class MinStack {
-    private Stack<Integer> stack;
-    private Stack<Integer> minStack;
+    private Node head;
 
-    public MinStack() {
-        stack = new Stack<>();
-        minStack = new Stack<>();
-    }
-    
-    public void push(int val) {
-        stack.push(val);
-        if (minStack.isEmpty()) {
-            minStack.push(val);
-        } else {
-            minStack.push(Math.min(val, minStack.peek()));
+    private static class Node {
+        int val;
+        int min;
+        Node next;
+
+        Node(int val, int min, Node next) {
+            this.val = val;
+            this.min = min;
+            this.next = next;
         }
     }
-    
+
+    public MinStack() {
+        head = null;
+    }
+
+    public void push(int val) {
+        if (head == null) {
+            head = new Node(val, val, null);
+        } else {
+            head = new Node(val, Math.min(val, head.min), head);
+        }
+    }
+
     public void pop() {
-        stack.pop();
-        minStack.pop();
+        head = head.next;
     }
-    
+
     public int top() {
-        return stack.peek();
+        return head.val;
     }
-    
+
     public int getMin() {
-        return minStack.peek();
+        return head.min;
     }
 }
