@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0400-nth-digit](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0400-nth-digit) |
 | [0412-fizz-buzz](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0507-perfect-number) |
+| [0633-sum-of-square-numbers](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0633-sum-of-square-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0234-palindrome-linked-list) |
+| [0633-sum-of-square-numbers](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0633-sum-of-square-numbers) |
 | [0876-middle-of-the-linked-list](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0367-valid-perfect-square) |
 | [0400-nth-digit](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0400-nth-digit) |
+| [0633-sum-of-square-numbers](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0633-sum-of-square-numbers) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Dynamic Programming
 |  |
