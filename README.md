@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0067-add-binary) |
 | [0115-distinct-subsequences](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0115-distinct-subsequences) |
+| [0125-valid-palindrome](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0242-valid-anagram) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0234-palindrome-linked-list) |
