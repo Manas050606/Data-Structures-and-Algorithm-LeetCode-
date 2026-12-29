@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0088-merge-sorted-array) |
 | [0119-pascals-triangle-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0119-pascals-triangle-ii) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0232-implement-queue-using-stacks) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0086-partition-list) |
@@ -171,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0115-distinct-subsequences) |
 | [0119-pascals-triangle-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0119-pascals-triangle-ii) |
@@ -324,4 +328,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0169-majority-element) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
