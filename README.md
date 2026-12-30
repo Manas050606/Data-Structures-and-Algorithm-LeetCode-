@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3904-smallest-stable-index-ii) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0412-fizz-buzz) |
+| [3842-toggle-light-bulbs](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
@@ -208,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/0268-missing-number) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3842-toggle-light-bulbs](https://github.com/Manas050606/Data-Structures-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
