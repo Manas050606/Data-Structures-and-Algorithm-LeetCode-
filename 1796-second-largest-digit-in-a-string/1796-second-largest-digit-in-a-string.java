@@ -1,19 +1,20 @@
 class Solution {
     public int secondHighest(String s) {
-        String digitsOnly = s.replaceAll("[^0-9]", "");
-        char[] ch = digitsOnly.toCharArray();
-        int n = ch.length;
+        int max = -1;
+        int secondMax = -1;
         
-        if (n < 2) return -1;
-        
-        Arrays.sort(ch);
-        
-        for (int i = n - 2; i >= 0; i--) {
-            if (ch[i] < ch[n - 1]) {
-                return ch[i] - '0';
+        for (char c : s.toCharArray()) {
+            if (Character.isDigit(c)) {
+                int num = c - '0';
+                if (num > max) {
+                    secondMax = max;
+                    max = num;
+                } else if (num < max && num > secondMax) {
+                    secondMax = num;
+                }
             }
         }
         
-        return -1;
+        return secondMax;
     }
 }
